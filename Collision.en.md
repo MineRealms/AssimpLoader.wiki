@@ -1,6 +1,6 @@
 # Collision
 
-<p align="center"><a href="Collision.md">中文</a> · <a href="Collision.en.md">English</a></p>
+<p align="center"><a href="Collision">中文</a> · <a href="Collision.en">English</a></p>
 
 ## Four collision modes
 
@@ -30,5 +30,5 @@ All four modes support rays. The BVH for a skinned mesh is cached per pose snaps
 ## Division of labour
 
 - Collision here serves raycasts and spatial queries for the workbench, attachments and consumer logic.
-- Character rigid bodies, joints and ragdolls belong to Bullet physics — see [IK and Physics](IK-and-Physics.en.md).
+- Character rigid bodies, joints and ragdolls belong to Bullet physics — see [IK and Physics](IK-and-Physics.en).
 - The sphere / capsule colliders that come with Spring Bone are for secondary motion only.

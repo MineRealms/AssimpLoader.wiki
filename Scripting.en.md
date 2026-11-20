@@ -1,6 +1,6 @@
 # Scripting
 
-<p align="center"><a href="Scripting.md">中文</a> · <a href="Scripting.en.md">English</a></p>
+<p align="center"><a href="Scripting">中文</a> · <a href="Scripting.en">English</a></p>
 
 KubeJS is optional. Model files and skeleton configuration still live in resource packs or `.instance.json` sidecars; scripts only issue commands. Clips, IK, springs, morph and rendering all run in the Java / GPU runtime — there are no per-bone or per-vertex JS callbacks.
 

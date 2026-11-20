@@ -1,6 +1,6 @@
 # Workbench Extensions
 
-<p align="center"><a href="Workbench-Extensions.md">中文</a> · <a href="Workbench-Extensions.en.md">English</a></p>
+<p align="center"><a href="Workbench-Extensions">中文</a> · <a href="Workbench-Extensions.en">English</a></p>
 
 Other mods can plug their own configuration panels into AssimpLoader's shared workbench, reusing the same preview viewport, inspector, undo history and save / export flow.
 

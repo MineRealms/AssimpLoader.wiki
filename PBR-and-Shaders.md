@@ -1,6 +1,6 @@
 # PBR 与光影
 
-<p align="center"><a href="PBR-and-Shaders.en.md">English</a> · <a href="PBR-and-Shaders.md">中文</a></p>
+<p align="center"><a href="PBR-and-Shaders.en">English</a> · <a href="PBR-and-Shaders">中文</a></p>
 
 ## 材质工作流
 

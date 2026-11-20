@@ -1,6 +1,6 @@
 # 工作台扩展
 
-<p align="center"><a href="Workbench-Extensions.en.md">English</a> · <a href="Workbench-Extensions.md">中文</a></p>
+<p align="center"><a href="Workbench-Extensions.en">English</a> · <a href="Workbench-Extensions">中文</a></p>
 
 其他模组可以把自己的配置面板接入 AssimpLoader 的共享工作台，复用同一个预览视口、Inspector、撤销历史与保存 / 导出流程。
 

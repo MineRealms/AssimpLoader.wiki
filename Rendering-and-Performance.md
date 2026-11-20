@@ -1,6 +1,6 @@
 # 渲染与性能
 
-<p align="center"><a href="Rendering-and-Performance.en.md">English</a> · <a href="Rendering-and-Performance.md">中文</a></p>
+<p align="center"><a href="Rendering-and-Performance.en">English</a> · <a href="Rendering-and-Performance">中文</a></p>
 
 ## GPU 蒙皮
 

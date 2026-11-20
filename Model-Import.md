@@ -1,6 +1,6 @@
 # 模型导入
 
-<p align="center"><a href="Model-Import.en.md">English</a> · <a href="Model-Import.md">中文</a></p>
+<p align="center"><a href="Model-Import.en">English</a> · <a href="Model-Import">中文</a></p>
 
 ## 支持的来源
 

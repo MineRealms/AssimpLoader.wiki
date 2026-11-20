@@ -1,6 +1,6 @@
 # Rendering and Performance
 
-<p align="center"><a href="Rendering-and-Performance.md">中文</a> · <a href="Rendering-and-Performance.en.md">English</a></p>
+<p align="center"><a href="Rendering-and-Performance">中文</a> · <a href="Rendering-and-Performance.en">English</a></p>
 
 ## GPU skinning
 

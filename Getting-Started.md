@@ -1,6 +1,6 @@
 # 快速开始
 
-<p align="center"><a href="Getting-Started.en.md">English</a> · <a href="Getting-Started.md">中文</a></p>
+<p align="center"><a href="Getting-Started.en">English</a> · <a href="Getting-Started">中文</a></p>
 
 ## 环境
 
@@ -34,7 +34,7 @@ versions/1.21.1-neoforge/build/libs/assimploader-1.21.1-1.0.0-neoforge.jar
 
 在 **Edit** 中点击导入图标，用系统原生文件选择框选中 FBX / GLB 或工作台 ZIP。导入完成后进入 **Tree** 调整尺寸、材质与动画，**Save** 保存为可再次打开的项目。
 
-工作台修改的是配置与项目文件，不会改写源 FBX 的网格、UV、蒙皮权重或关键帧。详见 [游戏内工作台](Workbench.md)。
+工作台修改的是配置与项目文件，不会改写源 FBX 的网格、UV、蒙皮权重或关键帧。详见 [游戏内工作台](Workbench)。
 
 ## 接入第一个模型
 
@@ -54,10 +54,10 @@ versions/1.21.1-neoforge/build/libs/assimploader-1.21.1-1.0.0-neoforge.jar
 
 资源包里的模型、贴图与配置改动用 `F3+T` 重载；外部覆盖目录用 `/assimploader reload`。Java 代码改动需要重启客户端。
 
-PBR 效果需要一个支持 LabPBR 材质模式的光影包，见 [PBR 与光影](PBR-and-Shaders.md)。
+PBR 效果需要一个支持 LabPBR 材质模式的光影包，见 [PBR 与光影](PBR-and-Shaders)。
 
 ## 下一步
 
 - 角色换模：[RigWorks](https://github.com/MineRealms/RigWorks)
-- 美术交付细节：[资产管线](Asset-Pipeline.md)
-- 脚本化动画：[脚本](Scripting.md)
+- 美术交付细节：[资产管线](Asset-Pipeline)
+- 脚本化动画：[脚本](Scripting)

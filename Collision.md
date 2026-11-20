@@ -1,6 +1,6 @@
 # 碰撞
 
-<p align="center"><a href="Collision.en.md">English</a> · <a href="Collision.md">中文</a></p>
+<p align="center"><a href="Collision.en">English</a> · <a href="Collision">中文</a></p>
 
 ## 四级碰撞模式
 
@@ -30,5 +30,5 @@ Optional<RayHit> hit = collision.raycast(pose, ray, maxDistance, ModelCollision.
 ## 与物理的分工
 
 - 这里的碰撞面向射线与空间查询，服务于工作台、挂点与消费者逻辑。
-- 角色刚体、关节与布娃娃属于 Bullet 物理，见 [IK 与物理](IK-and-Physics.md)。
+- 角色刚体、关节与布娃娃属于 Bullet 物理，见 [IK 与物理](IK-and-Physics)。
 - Spring Bone 自带的球 / 胶囊碰撞体只用于次级运动。

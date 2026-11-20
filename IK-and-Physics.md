@@ -1,6 +1,6 @@
 # IK 与物理
 
-<p align="center"><a href="IK-and-Physics.en.md">English</a> · <a href="IK-and-Physics.md">中文</a></p>
+<p align="center"><a href="IK-and-Physics.en">English</a> · <a href="IK-and-Physics">中文</a></p>
 
 ## IK
 
@@ -55,4 +55,4 @@
 
 ## 碰撞体
 
-Spring Bone 的碰撞体用于次级运动，模型的四级碰撞另见 [碰撞](Collision.md)。
+Spring Bone 的碰撞体用于次级运动，模型的四级碰撞另见 [碰撞](Collision)。

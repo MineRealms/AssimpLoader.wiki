@@ -1,6 +1,6 @@
 # 脚本
 
-<p align="center"><a href="Scripting.en.md">English</a> · <a href="Scripting.md">中文</a></p>
+<p align="center"><a href="Scripting.en">English</a> · <a href="Scripting">中文</a></p>
 
 KubeJS 是可选依赖。模型文件与骨架配置仍放在资源包或 `.instance.json` 侧车中，脚本只下发指令；片段、IK、Spring、Morph 与渲染都在 Java / GPU 运行时完成，没有逐骨骼或逐顶点的 JS 回调。
 

@@ -1,6 +1,6 @@
 # IK and Physics
 
-<p align="center"><a href="IK-and-Physics.md">中文</a> · <a href="IK-and-Physics.en.md">English</a></p>
+<p align="center"><a href="IK-and-Physics">中文</a> · <a href="IK-and-Physics.en">English</a></p>
 
 ## IK
 
@@ -55,4 +55,4 @@ Ragdoll engages on character death or on script request and hands control back t
 
 ## Colliders
 
-Spring Bone colliders drive secondary motion only. The model's four-level collision is covered in [Collision](Collision.en.md).
+Spring Bone colliders drive secondary motion only. The model's four-level collision is covered in [Collision](Collision.en).

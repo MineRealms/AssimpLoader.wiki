@@ -1,6 +1,6 @@
 # 动画系统
 
-<p align="center"><a href="Animation.en.md">English</a> · <a href="Animation.md">中文</a></p>
+<p align="center"><a href="Animation.en">English</a> · <a href="Animation">中文</a></p>
 
 ## 组成
 
@@ -41,7 +41,7 @@ GPU 蒙皮 / 物理 / 渲染
 - 链式 IK
 - Spring Bone 次级运动
 
-详见 [IK 与物理](IK-and-Physics.md)。
+详见 [IK 与物理](IK-and-Physics)。
 
 ## 更新节奏
 
@@ -53,7 +53,7 @@ GPU 蒙皮 / 物理 / 渲染
 
 ## 脚本
 
-动画状态、权重、目标与姿态修正可以通过 KubeJS 交给脚本，脚本给出意图，不逐顶点求解。详见 [脚本](Scripting.md)。
+动画状态、权重、目标与姿态修正可以通过 KubeJS 交给脚本，脚本给出意图，不逐顶点求解。详见 [脚本](Scripting)。
 
 ## 调试
 

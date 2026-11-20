@@ -1,6 +1,6 @@
 # 游戏内工作台
 
-<p align="center"><a href="Workbench.en.md">English</a> · <a href="Workbench.md">中文</a></p>
+<p align="center"><a href="Workbench.en">English</a> · <a href="Workbench">中文</a></p>
 
 `/lookdev` 打开的是原生 Minecraft Screen 界面，不依赖 ModernUI。工作台把 FBX 等资产变成可编辑项目：调整配置、预览动画、保存后再次打开。它不回写源 FBX 的网格、UV、蒙皮权重或关键帧。
 

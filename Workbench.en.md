@@ -1,6 +1,6 @@
 # In-game Workbench
 
-<p align="center"><a href="Workbench.md">中文</a> · <a href="Workbench.en.md">English</a></p>
+<p align="center"><a href="Workbench">中文</a> · <a href="Workbench.en">English</a></p>
 
 `/lookdev` opens a native Minecraft screen, not a ModernUI dependency. The workbench turns FBX and similar assets into editable projects: adjust configuration, preview animation, save, and reopen later. It never rewrites meshes, UVs, skin weights or keyframes in the source FBX.
 

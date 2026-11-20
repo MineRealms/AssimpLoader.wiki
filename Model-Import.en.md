@@ -1,6 +1,6 @@
 # Model Import
 
-<p align="center"><a href="Model-Import.md">中文</a> · <a href="Model-Import.en.md">English</a></p>
+<p align="center"><a href="Model-Import">中文</a> · <a href="Model-Import.en">English</a></p>
 
 ## Supported sources
 

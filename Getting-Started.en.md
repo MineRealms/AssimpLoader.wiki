@@ -1,6 +1,6 @@
 # Getting Started
 
-<p align="center"><a href="Getting-Started.md">中文</a> · <a href="Getting-Started.en.md">English</a></p>
+<p align="center"><a href="Getting-Started">中文</a> · <a href="Getting-Started.en">English</a></p>
 
 ## Requirements
 
@@ -34,7 +34,7 @@ Press `L` after entering a world, or run `/lookdev`. The first row of tabs selec
 
 In **Edit**, click the import icon and pick an FBX / GLB or a workbench ZIP through the native OS file picker. Once import finishes, switch to **Tree** to adjust scale, materials and animation, then **Save** to keep the project openable later.
 
-The workbench edits configuration and project files. It never rewrites meshes, UVs, skin weights or keyframes in the source FBX. See [In-game Workbench](Workbench.en.md).
+The workbench edits configuration and project files. It never rewrites meshes, UVs, skin weights or keyframes in the source FBX. See [In-game Workbench](Workbench.en).
 
 ## Wiring up a first model
 
@@ -54,10 +54,10 @@ Use `"mode": "static"` for fixed display pieces; use `"dynamic"` for parts that 
 
 `F3+T` reloads models, textures and configuration from resource packs; `/assimploader reload` reloads external override directories. Java code changes need a client restart.
 
-PBR results need a shader pack that supports the LabPBR material mode — see [PBR and Shaders](PBR-and-Shaders.en.md).
+PBR results need a shader pack that supports the LabPBR material mode — see [PBR and Shaders](PBR-and-Shaders.en).
 
 ## Next steps
 
 - Player character models: [RigWorks](https://github.com/MineRealms/RigWorks)
-- Art delivery details: [Asset Pipeline](Asset-Pipeline.en.md)
-- Scripted animation: [Scripting](Scripting.en.md)
+- Art delivery details: [Asset Pipeline](Asset-Pipeline.en)
+- Scripted animation: [Scripting](Scripting.en)

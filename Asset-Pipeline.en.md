@@ -1,6 +1,6 @@
 # Asset Pipeline
 
-<p align="center"><a href="Asset-Pipeline.md">中文</a> · <a href="Asset-Pipeline.en.md">English</a></p>
+<p align="center"><a href="Asset-Pipeline">中文</a> · <a href="Asset-Pipeline.en">English</a></p>
 
 ## What to deliver
 
@@ -62,7 +62,7 @@ The repository ships export scripts for Blender / Maya / 3ds Max that produce FB
 - local path: `AssimpLoader/tools/dcc/`
 - documentation: [Exporting from the three packages](https://github.com/MineRealms/AssimpLoader/blob/multiversion/docs/guides/DCC_EXPORTERS.md)
 
-Exporters only produce baseline delivery data; the PBR recognition conventions are covered in [PBR and Shaders](PBR-and-Shaders.en.md).
+Exporters only produce baseline delivery data; the PBR recognition conventions are covered in [PBR and Shaders](PBR-and-Shaders.en).
 
 ## Agent automation
 
@@ -83,5 +83,5 @@ When you want an agent to tidy and import assets inside the modelling package:
 ## Reference
 
 - [PBR asset integration spec](https://github.com/MineRealms/AssimpLoader/blob/multiversion/docs/guides/PBR_ASSET_SPEC.md)
-- [In-game Workbench](Workbench.en.md)
-- [Model Import](Model-Import.en.md)
+- [In-game Workbench](Workbench.en)
+- [Model Import](Model-Import.en)

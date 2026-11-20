@@ -1,6 +1,6 @@
 # 资产管线
 
-<p align="center"><a href="Asset-Pipeline.en.md">English</a> · <a href="Asset-Pipeline.md">中文</a></p>
+<p align="center"><a href="Asset-Pipeline.en">English</a> · <a href="Asset-Pipeline">中文</a></p>
 
 ## 交付方式
 
@@ -62,7 +62,7 @@ bpy.ops.export_scene.fbx(
 - 本地路径：`AssimpLoader/tools/dcc/`
 - 说明：[三种软件导出](https://github.com/MineRealms/AssimpLoader/blob/multiversion/docs/guides/DCC_EXPORTERS.md)
 
-导出器只生成基础交付数据，PBR 识别约定以 [PBR 与光影](PBR-and-Shaders.md) 为准。
+导出器只生成基础交付数据，PBR 识别约定以 [PBR 与光影](PBR-and-Shaders) 为准。
 
 ## Agent 自动化
 
@@ -83,5 +83,5 @@ bpy.ops.export_scene.fbx(
 ## 参考
 
 - [PBR 资产接入规范](https://github.com/MineRealms/AssimpLoader/blob/multiversion/docs/guides/PBR_ASSET_SPEC.md)
-- [模型工作台](Workbench.md)
-- [模型导入](Model-Import.md)
+- [模型工作台](Workbench)
+- [模型导入](Model-Import)

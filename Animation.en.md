@@ -1,6 +1,6 @@
 # Animation
 
-<p align="center"><a href="Animation.md">中文</a> · <a href="Animation.en.md">English</a></p>
+<p align="center"><a href="Animation">中文</a> · <a href="Animation.en">English</a></p>
 
 ## How it fits together
 
@@ -41,7 +41,7 @@ Beyond clips, procedural corrections can be layered on:
 - chain IK
 - Spring Bone secondary motion
 
-See [IK and Physics](IK-and-Physics.en.md).
+See [IK and Physics](IK-and-Physics.en).
 
 ## Update cadence
 
@@ -53,7 +53,7 @@ Instance definitions support `trails` (attachment ribbon trails), `particles` (b
 
 ## Scripting
 
-Animation states, weights, targets and pose corrections can be handed to scripts through KubeJS; scripts state intent and never solve per-vertex. See [Scripting](Scripting.en.md).
+Animation states, weights, targets and pose corrections can be handed to scripts through KubeJS; scripts state intent and never solve per-vertex. See [Scripting](Scripting.en).
 
 ## Debugging
 

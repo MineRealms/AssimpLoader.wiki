@@ -1,6 +1,6 @@
 # PBR and Shaders
 
-<p align="center"><a href="PBR-and-Shaders.md">中文</a> · <a href="PBR-and-Shaders.en.md">English</a></p>
+<p align="center"><a href="PBR-and-Shaders">中文</a> · <a href="PBR-and-Shaders.en">English</a></p>
 
 ## Material workflows
 
